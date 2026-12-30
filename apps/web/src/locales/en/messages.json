@@ -19630,7 +19630,7 @@
       }
     }
   },
-  "pamCoverageAcrossSharedFolderOne": {
+  "pamCoverageAcrossSharedFoldersSingular": {
     "message": "Across $COUNT$ shared folder",
     "placeholders": {
       "count": {
@@ -19639,7 +19639,7 @@
       }
     }
   },
-  "pamCoverageAcrossSharedFolderMany": {
+  "pamCoverageAcrossSharedFolders": {
     "message": "Across $COUNT$ shared folders",
     "placeholders": {
       "count": {
@@ -19651,7 +19651,7 @@
   "pamCoverageAllItemsCovered": {
     "message": "All items are covered"
   },
-  "pamCoverageSharedFolderCountOne": {
+  "pamCoverageSharedFolderCountSingular": {
     "message": "$COVERED$ of $TOTAL$ shared folder",
     "placeholders": {
       "covered": {
@@ -19664,7 +19664,7 @@
       }
     }
   },
-  "pamCoverageSharedFolderCountMany": {
+  "pamCoverageSharedFolderCount": {
     "message": "$COVERED$ of $TOTAL$ shared folders",
     "placeholders": {
       "covered": {
@@ -19677,7 +19677,7 @@
       }
     }
   },
-  "pamCoverageItemCountOne": {
+  "pamCoverageItemCountSingular": {
     "message": "$COVERED$ of $TOTAL$ item",
     "placeholders": {
       "covered": {
@@ -19690,7 +19690,7 @@
       }
     }
   },
-  "pamCoverageItemCountMany": {
+  "pamCoverageItemCount": {
     "message": "$COVERED$ of $TOTAL$ items",
     "placeholders": {
       "covered": {
